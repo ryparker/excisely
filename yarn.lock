@@ -6131,9 +6131,9 @@ knip@^5.85.0:
     zod "^4.1.11"
 
 kysely@^0.28.5:
-  version "0.28.11"
-  resolved "https://registry.yarnpkg.com/kysely/-/kysely-0.28.11.tgz#23b0d027cf59401e66d516eb23ed5e8e945fd4fd"
-  integrity sha512-zpGIFg0HuoC893rIjYX1BETkVWdDnzTzF5e0kWXJFg5lE0k1/LfNWBejrcnOFu8Q2Rfq/hTDTU7XLUM8QOrpzg==
+  version "0.28.13"
+  resolved "https://registry.yarnpkg.com/kysely/-/kysely-0.28.13.tgz#fc36e99b0e17cb2a856674700b733d7e319c3d8b"
+  integrity sha512-jCkYDvlfzOyHaVsrvR4vnNZxG30oNv2jbbFBjTQAUG8n0h07HW0sZJHk4KAQIRyu9ay+Rg+L8qGa3lwt8Gve9w==
 
 language-subtag-registry@^0.3.20:
   version "0.3.23"
